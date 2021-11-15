@@ -12,22 +12,23 @@
 * Setting up user auth backend - Sohee
 * Setting up user auth frontend - Subin
 * Discussing schema breakdown - All
-* Research calendar APIs - Matt
+* Research creating a calendar from scratch - Matt
 * Research openFDA drug APIs - Suzanne
 
 ### Nov. 15th
 * Build out medication backend - Sohee
-* Start splash page component - Matt
-* Set up skeleton for user profile page & navbar - Subin
-* Pull request reviews & basic formatting - Suzanne
+* Create calendar skeleton - Matt
+* Set up skeleton for user profile page - Subin
+* Pull request reviews & start splash page component - Suzanne
 
 ### Nov. 16th 
-* Calendar integration - Matt, Sohee
-* Medication list component - Subin
-* Review pull requests & user details component - Suzanne
+* Styling splash page - Matt
+* Integrating medication backend into medication list - Subin
+* Integrating google maps api - Sohee
+* Review pull requests & integrating medication backend into calendar - Suzanne
 
 ### Nov. 17th
-* Google maps component - Sohee
+* Continue google maps component - Sohee
 * Continue calendar - Matt
 * Continue medication list CRUD & CSS - Subin
 * Review pull requests & styling for user page - Suzanne
