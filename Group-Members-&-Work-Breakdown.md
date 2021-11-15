@@ -1,10 +1,10 @@
 # Group Members & Work Breakdown
 
 ## Group Members
-* Suzanne Li
-* Subin Cho
-* Sohee Park
-* Matt Swedin
+* Suzanne Li - Team Lead (Flex)
+* Subin Cho - Frontend
+* Sohee Park - Backend
+* Matt Swedin -Flex
 
 ## Work Breakdown
 ### Nov. 13th & Nov. 14th
