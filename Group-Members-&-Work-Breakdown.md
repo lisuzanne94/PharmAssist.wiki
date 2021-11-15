@@ -16,14 +16,13 @@
 * Research openFDA drug APIs - Suzanne
 
 ### Nov. 15th
-* Build out user backend - Sohee
+* Build out medication backend - Sohee
 * Start splash page component - Matt
 * Set up skeleton for user profile page & navbar - Subin
 * Pull request reviews & basic formatting - Suzanne
 
 ### Nov. 16th 
-* Build out medication backend - Sohee
-* Calendar component - Matt
+* Calendar integration - Matt, Sohee
 * Medication list component - Subin
 * Review pull requests & user details component - Suzanne
 
