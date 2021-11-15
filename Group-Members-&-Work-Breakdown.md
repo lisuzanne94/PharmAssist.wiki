@@ -23,7 +23,7 @@
 
 ### Nov. 16th 
 * Styling splash page - Matt
-* Integrating medication backend into medication list - Subin
+* Integrating medication backend into frontend medication list - Subin
 * Integrating google maps api - Sohee
 * Review pull requests & integrating medication backend into calendar - Suzanne
 
