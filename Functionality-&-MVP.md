@@ -6,5 +6,5 @@
 * Modals that contain drug information pertaining to the user's regimen using the openFDA API
 * A map that displays the nearest pharmacies to the patient using the Google Maps API
 
-## Bonus Features
+### Bonus Features
 * Ensure valid medication name input upon creation by querying user input against RxNav API
